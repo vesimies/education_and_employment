@@ -1,0 +1,15 @@
+# Ignore raw data files
+data/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+
+# OS-specific files
+.DS_Store
